@@ -14,7 +14,12 @@ Team members are Ku jayeon, Kim youngHun, Lee Sangmin.
 
 
 In this wiki, we will share whole source codes including binary files.
-All about the project commited to this repository is licensed by GPL.
+All about the project commited to this repository is licensed by whatever. (mainly GPL)
 
 Last updated date: 25. Apr. 2015
 haveagd@gmail.com
+
+ps>
+![](https://queenscompsci.files.wordpress.com/2014/05/reassuring.png)
+
+I attached several images making so fun~ (originally posted site: queenscompsci.files.wordpress.com)
